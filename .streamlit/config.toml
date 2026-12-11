@@ -1,11 +1,63 @@
 
 [theme]
 base = "light"
-primaryColor = "#334638"
-backgroundColor = "#F6F5F0"
-secondaryBackgroundColor = "#EAECE5"
-textColor = "#242622"
-font = "sans serif"
+
+# Color palette
+primaryColor = "#293D32"
+backgroundColor = "#F8F8F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#202923"
+borderColor = "#DDDFD8"
+linkColor = "#496453"
+
+# Typography
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap, sans-serif"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap, monospace"
+
+baseFontSize = 16
+baseFontWeight = 400
+
+headingFontSizes = [
+    "2.75rem",
+    "1.5rem",
+    "1.125rem",
+    "1rem",
+    "0.875rem",
+    "0.875rem"
+]
+
+headingFontWeights = [
+    500,
+    600,
+    500,
+    500,
+    500,
+    500
+]
+
+# Interface components
+baseRadius = "0.25rem"
+buttonRadius = "0.25rem"
+showWidgetBorder = true
+
+# Data visualization
+chartCategoricalColors = [
+    "#496453",
+    "#829687",
+    "#B2BDB0",
+    "#293D32",
+    "#737B71",
+    "#C2C8BE"
+]
+
+chartSequentialColors = [
+    "#E8EDE7",
+    "#C6D1C5",
+    "#92A795",
+    "#496453",
+    "#293D32"
+]
 
 [client]
 toolbarMode = "minimal"
